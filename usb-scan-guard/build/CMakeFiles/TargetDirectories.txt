@@ -1,0 +1,3 @@
+C:/Users/guilh/Desktop/usb-scan-guard/build/CMakeFiles/usb-scan-guard.dir
+C:/Users/guilh/Desktop/usb-scan-guard/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/guilh/Desktop/usb-scan-guard/build/CMakeFiles/ZERO_CHECK.dir

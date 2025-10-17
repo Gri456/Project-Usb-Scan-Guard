@@ -1,0 +1,10 @@
+^C:\USERS\GUILH\DESKTOP\USB-SCAN-GUARD\BUILD\CMAKEFILES\69C9DF52BFEE7A0F7037C14115AAA227\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/guilh/Desktop/usb-scan-guard -BC:/Users/guilh/Desktop/usb-scan-guard/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/guilh/Desktop/usb-scan-guard/build/UsbScanGuard.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
